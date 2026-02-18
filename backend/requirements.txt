@@ -1,0 +1,6 @@
+flask
+flask-restful
+redis
+python-dotenv
+gunicorn
+flask_cors

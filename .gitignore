@@ -1,0 +1,76 @@
+############################
+# OS
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# ENV / Secrets
+############################
+.env
+.env.*
+*.env
+
+############################
+# Python / Flask
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+.env/
+.venv/
+pip-wheel-metadata/
+
+# Flask
+instance/
+*.log
+
+############################
+# Node / Vue
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build Vue
+dist/
+.cache/
+.vite/
+
+############################
+# Docker
+############################
+*.tar
+docker-compose.override.yml
+
+############################
+# Editor / IDE
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+
+############################
+# Azure
+############################
+.azure/
+.azure-pipelines/
+
+############################
+# Nginx
+############################
+# (NO ignorar nginx.conf si lo usas)
+# nginx.conf
+
+############################
+# Misc
+############################
+coverage/
+reports/
